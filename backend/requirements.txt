@@ -24,3 +24,6 @@ edge-tts
 
 # Audio playback and processing
 pydub
+
+# Cross-encoder for re-ranking
+sentence-transformers==2.2.2

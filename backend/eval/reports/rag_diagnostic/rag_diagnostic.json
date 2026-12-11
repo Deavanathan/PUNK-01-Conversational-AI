@@ -1,0 +1,133 @@
+{
+  "index_stats": {
+    "total_vectors": 267,
+    "dimension": 3072,
+    "index_type": "IndexHNSWFlat",
+    "index_size_mb": 3.21,
+    "pickles_size_mb": 0.07,
+    "total_size_mb": 3.29
+  },
+  "speed": {
+    "embedding_ms": {
+      "mean": 433.6,
+      "median": 417.54,
+      "min": 377.82,
+      "max": 712.45,
+      "p95": 466.77
+    },
+    "search_ms": {
+      "mean": 0.32,
+      "median": 0.28,
+      "min": 0.25,
+      "max": 0.6,
+      "p95": 0.46
+    },
+    "total_ms": {
+      "mean": 433.92,
+      "median": 417.89,
+      "min": 378.11,
+      "max": 713.05,
+      "p95": 467.05
+    }
+  },
+  "quality": {
+    "precision": {
+      "@1": 0.44,
+      "@3": 0.32,
+      "@5": 0.192
+    },
+    "recall": {
+      "@1": 0.42,
+      "@3": 0.9,
+      "@5": 0.9
+    },
+    "mrr": 0.68,
+    "ndcg@5": 0.7396
+  },
+  "embedding_quality": {
+    "top1_similarity": {
+      "mean": 0.7718,
+      "median": 0.7631,
+      "min": 0.6879,
+      "max": 0.8535
+    },
+    "all_similarities": {
+      "mean": 0.7279,
+      "median": 0.734,
+      "std": 0.0517
+    }
+  },
+  "relevance": {
+    "mean": 0.7557,
+    "median": 0.7569,
+    "min": 0.6297,
+    "max": 0.8511,
+    "std": 0.0484
+  },
+  "failures": {
+    "total_queries": 25,
+    "failed_retrievals": 2,
+    "failure_rate": 0.08,
+    "low_confidence_count": 0,
+    "examples": [
+      {
+        "question": "Which companies recruit from Sri Eshwar College?",
+        "expected": [
+          "Overview.txt"
+        ],
+        "retrieved": [
+          "Dataset.txt",
+          "Achievements.txt"
+        ]
+      },
+      {
+        "question": "What technologies are taught in CSE department?",
+        "expected": [
+          "Overview.txt"
+        ],
+        "retrieved": [
+          "Departments.txt",
+          "Dataset.txt"
+        ]
+      }
+    ]
+  },
+  "coverage": {
+    "total_sources": 8,
+    "used_sources": 8,
+    "coverage_rate": 1.0,
+    "source_distribution": {
+      "Dataset.txt": 25,
+      "Achievements.txt": 5,
+      "Cutoffs.txt": 5,
+      "Hostel.txt": 5,
+      "Overview.txt": 4,
+      "Fees_Structure.txt": 2,
+      "Higher_Education.txt": 2,
+      "Departments.txt": 2
+    },
+    "most_used": [
+      [
+        "Dataset.txt",
+        25
+      ],
+      [
+        "Achievements.txt",
+        5
+      ],
+      [
+        "Cutoffs.txt",
+        5
+      ],
+      [
+        "Hostel.txt",
+        5
+      ],
+      [
+        "Overview.txt",
+        4
+      ]
+    ],
+    "unused_sources": []
+  }
+}

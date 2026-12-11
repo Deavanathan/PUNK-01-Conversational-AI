@@ -1,0 +1,64 @@
+================================================================================
+RAG SYSTEM DIAGNOSTIC REPORT
+================================================================================
+
+## 1. INDEX STATISTICS
+Total Vectors: 267
+Dimension: 3072
+Index Type: IndexHNSWFlat
+Storage Size: 3.29 MB
+
+## 2. RETRIEVAL SPEED
+Embedding Time: 433.6ms avg
+Search Time: 0.32ms avg
+Total Time: 433.92ms avg
+P95 Latency: 467.05ms
+
+## 3. RETRIEVAL QUALITY
+Precision@1: 0.44
+Precision@3: 0.32
+Recall@3: 0.9
+MRR: 0.68
+NDCG@5: 0.7396
+
+## 4. EMBEDDING QUALITY
+Top-1 Avg Similarity: 0.7718
+Top-1 Min Similarity: 0.6879
+
+## 5. CONTEXT RELEVANCE
+Query-Context Similarity: 0.7557 ± 0.0484
+
+## 6. FAILURE ANALYSIS
+Failed Retrievals: 2/25
+Failure Rate: 8.00%
+
+Failed Examples:
+
+  1. Question: Which companies recruit from Sri Eshwar College?
+     Expected: ['Overview.txt']
+     Retrieved: ['Dataset.txt', 'Achievements.txt']
+
+  2. Question: What technologies are taught in CSE department?
+     Expected: ['Overview.txt']
+     Retrieved: ['Departments.txt', 'Dataset.txt']
+
+## 7. DATA COVERAGE
+Source Coverage: 8/8
+Coverage Rate: 100.00%
+
+Most Used Sources:
+  - Dataset.txt: 25 hits
+  - Achievements.txt: 5 hits
+  - Cutoffs.txt: 5 hits
+  - Hostel.txt: 5 hits
+  - Overview.txt: 4 hits
+
+## RECOMMENDATIONS
+
+⚠️  LOW PRECISION DETECTED
+  - Retrieval is not precise. Consider:
+    1. Smaller chunk size for better granularity
+    2. Query expansion (add synonyms, keywords)
+    3. Re-ranking with cross-encoder
+
+================================================================================

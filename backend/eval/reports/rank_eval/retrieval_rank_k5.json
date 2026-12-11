@@ -1,0 +1,422 @@
+{
+  "aggregate": {
+    "recall_at_5": 0.58,
+    "precision_at_5": 0.2467,
+    "hit_rate_at_5": 0.6,
+    "avg_retrieval_latency_ms": 548.9,
+    "samples_evaluated": 25,
+    "errors": 0,
+    "k": 5,
+    "sub_k_breakdown": {
+      "1": {
+        "recall": 0.3,
+        "precision": 0.32
+      },
+      "3": {
+        "recall": 0.58,
+        "precision": 0.2467
+      },
+      "5": {
+        "recall": 0.58,
+        "precision": 0.2467
+      }
+    }
+  },
+  "per_sample": [
+    {
+      "id": 1,
+      "question": "What is Sri Eshwar College of Engineering?",
+      "expected": [
+        "Overview.txt"
+      ],
+      "retrieved": [
+        "Dataset.txt",
+        "Overview.txt",
+        "Achievements.txt"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333,
+      "hit": 1.0,
+      "latency_ms": 800.9
+    },
+    {
+      "id": 2,
+      "question": "Where is the college located?",
+      "expected": [
+        "Overview.txt"
+      ],
+      "retrieved": [
+        "Dataset.txt",
+        "Overview.txt",
+        "Higher_Education.txt"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333,
+      "hit": 1.0,
+      "latency_ms": 568.9
+    },
+    {
+      "id": 3,
+      "question": "What departments are available?",
+      "expected": [
+        "Departments.txt"
+      ],
+      "retrieved": [
+        "Departments.txt",
+        "Overview.txt",
+        "Dataset.txt"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333,
+      "hit": 1.0,
+      "latency_ms": 484.2
+    },
+    {
+      "id": 4,
+      "question": "What are the hostel facilities?",
+      "expected": [
+        "Hostel.txt"
+      ],
+      "retrieved": [
+        "Dataset.txt",
+        "Hostel.txt"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.5,
+      "hit": 1.0,
+      "latency_ms": 500.8
+    },
+    {
+      "id": 5,
+      "question": "What is the fee structure for B.E CSE?",
+      "expected": [
+        "Fees_Structure.txt"
+      ],
+      "retrieved": [
+        "Fees_Structure.txt",
+        "Dataset.txt",
+        "Cutoffs.txt"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333,
+      "hit": 1.0,
+      "latency_ms": 643.6
+    },
+    {
+      "id": 6,
+      "question": "What are the cutoff marks for admission?",
+      "expected": [
+        "Cutoffs.txt"
+      ],
+      "retrieved": [
+        "Cutoffs.txt",
+        "Dataset.txt"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.5,
+      "hit": 1.0,
+      "latency_ms": 451.2
+    },
+    {
+      "id": 7,
+      "question": "Does the college offer placements?",
+      "expected": [
+        "Achievements.txt"
+      ],
+      "retrieved": [
+        "Dataset.txt",
+        "Overview.txt",
+        "Higher_Education.txt"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "hit": 0.0,
+      "latency_ms": 568.3
+    },
+    {
+      "id": 8,
+      "question": "What higher education support is available?",
+      "expected": [
+        "Higher_Education.txt"
+      ],
+      "retrieved": [
+        "Higher_Education.txt",
+        "Dataset.txt"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.5,
+      "hit": 1.0,
+      "latency_ms": 1371.3
+    },
+    {
+      "id": 9,
+      "question": "Is the college NAAC accredited?",
+      "expected": [
+        "Overview.txt"
+      ],
+      "retrieved": [
+        "Overview.txt",
+        "Dataset.txt"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.5,
+      "hit": 1.0,
+      "latency_ms": 407.6
+    },
+    {
+      "id": 10,
+      "question": "What are the college timings?",
+      "expected": [
+        "Overview.txt"
+      ],
+      "retrieved": [
+        "Overview.txt",
+        "Dataset.txt",
+        "Fees_Structure.txt"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333,
+      "hit": 1.0,
+      "latency_ms": 428.6
+    },
+    {
+      "id": 11,
+      "question": "Are there any research facilities?",
+      "expected": [
+        "Departments.txt",
+        "Achievements.txt"
+      ],
+      "retrieved": [
+        "Dataset.txt",
+        "Overview.txt"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "hit": 0.0,
+      "latency_ms": 425.3
+    },
+    {
+      "id": 12,
+      "question": "What sports facilities are available?",
+      "expected": [
+        "Overview.txt"
+      ],
+      "retrieved": [
+        "Dataset.txt",
+        "Hostel.txt"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "hit": 0.0,
+      "latency_ms": 915.5
+    },
+    {
+      "id": 13,
+      "question": "How many students are enrolled?",
+      "expected": [
+        "Dataset.txt"
+      ],
+      "retrieved": [
+        "Departments.txt",
+        "Overview.txt",
+        "Dataset.txt"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333,
+      "hit": 1.0,
+      "latency_ms": 422.0
+    },
+    {
+      "id": 14,
+      "question": "What is the faculty student ratio?",
+      "expected": [
+        "Dataset.txt"
+      ],
+      "retrieved": [
+        "Dataset.txt",
+        "Overview.txt"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.5,
+      "hit": 1.0,
+      "latency_ms": 440.7
+    },
+    {
+      "id": 15,
+      "question": "Are internships mandatory?",
+      "expected": [
+        "Achievements.txt"
+      ],
+      "retrieved": [
+        "Dataset.txt",
+        "Higher_Education.txt",
+        "Departments.txt"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "hit": 0.0,
+      "latency_ms": 435.5
+    },
+    {
+      "id": 16,
+      "question": "What is the average package in placements?",
+      "expected": [
+        "Achievements.txt"
+      ],
+      "retrieved": [
+        "Overview.txt",
+        "Dataset.txt",
+        "Achievements.txt"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333,
+      "hit": 1.0,
+      "latency_ms": 514.8
+    },
+    {
+      "id": 17,
+      "question": "Does the college have a library?",
+      "expected": [
+        "Overview.txt"
+      ],
+      "retrieved": [
+        "Dataset.txt",
+        "Overview.txt"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.5,
+      "hit": 1.0,
+      "latency_ms": 518.9
+    },
+    {
+      "id": 18,
+      "question": "What technical clubs are available?",
+      "expected": [
+        "Achievements.txt"
+      ],
+      "retrieved": [
+        "Departments.txt",
+        "Dataset.txt",
+        "Overview.txt"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "hit": 0.0,
+      "latency_ms": 453.9
+    },
+    {
+      "id": 19,
+      "question": "Is transport facility available?",
+      "expected": [
+        "Overview.txt"
+      ],
+      "retrieved": [
+        "Dataset.txt",
+        "Hostel.txt",
+        "Higher_Education.txt"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "hit": 0.0,
+      "latency_ms": 420.0
+    },
+    {
+      "id": 20,
+      "question": "What scholarships are available?",
+      "expected": [
+        "Fees_Structure.txt"
+      ],
+      "retrieved": [
+        "Dataset.txt",
+        "Higher_Education.txt",
+        "Departments.txt",
+        "Overview.txt"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "hit": 0.0,
+      "latency_ms": 455.8
+    },
+    {
+      "id": 21,
+      "question": "How do I apply for admission?",
+      "expected": [
+        "Cutoffs.txt"
+      ],
+      "retrieved": [
+        "Dataset.txt",
+        "Higher_Education.txt",
+        "Departments.txt"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "hit": 0.0,
+      "latency_ms": 440.8
+    },
+    {
+      "id": 22,
+      "question": "What entrepreneurship support exists?",
+      "expected": [
+        "Achievements.txt"
+      ],
+      "retrieved": [
+        "Dataset.txt",
+        "Higher_Education.txt",
+        "Departments.txt",
+        "Overview.txt"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "hit": 0.0,
+      "latency_ms": 465.7
+    },
+    {
+      "id": 23,
+      "question": "Are there industry collaborations?",
+      "expected": [
+        "Achievements.txt"
+      ],
+      "retrieved": [
+        "Dataset.txt"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "hit": 0.0,
+      "latency_ms": 454.8
+    },
+    {
+      "id": 24,
+      "question": "What extracurricular activities are offered?",
+      "expected": [
+        "Overview.txt"
+      ],
+      "retrieved": [
+        "Dataset.txt",
+        "Overview.txt",
+        "Higher_Education.txt"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333,
+      "hit": 1.0,
+      "latency_ms": 679.3
+    },
+    {
+      "id": 25,
+      "question": "Is there WiFi on campus?",
+      "expected": [
+        "Hostel.txt",
+        "Overview.txt"
+      ],
+      "retrieved": [
+        "Hostel.txt",
+        "Dataset.txt"
+      ],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.5,
+      "hit": 1.0,
+      "latency_ms": 455.3
+    }
+  ],
+  "timestamp": "2026-11-18 12:16:03",
+  "dataset_path": "D:\\Punk-01\\PUNK-01-Real-Time-Conversational-AI-Avatar\\backend\\eval\\test_dataset.json"
+}

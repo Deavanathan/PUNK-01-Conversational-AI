@@ -82,9 +82,14 @@ def _embed_query(text: str) -> np.ndarray:
     return vec
 
 
-def retrieve(query: str, top_k: int = TOP_K) -> dict:
+def retrieve(query: str, top_k: int = TOP_K, use_reranking: bool = False) -> dict:
     """
     Retrieve the most relevant chunks for a query.
+
+    Args:
+        query: User query
+        top_k: Number of candidates to retrieve from FAISS
+        use_reranking: Whether to apply cross-encoder re-ranking
 
     Returns:
         {
@@ -112,9 +117,21 @@ def retrieve(query: str, top_k: int = TOP_K) -> dict:
         if source_txt not in sources_seen:
             sources_seen.append(source_txt)
 
-    # Return top 3 chunks (best after retrieving top_k candidates)
+    # Apply re-ranking if enabled
+    if use_reranking and len(chunks) > 3:
+        try:
+            from rag_faiss.reranker import rerank_chunks
+            reranked = rerank_chunks(query, chunks, top_k=3)
+            final_chunks = reranked
+        except Exception as e:
+            # Fallback to top 3 if re-ranking fails
+            print(f"[RETRIEVER] Re-ranking failed: {e}, using top 3")
+            final_chunks = chunks[:3]
+    else:
+        final_chunks = chunks[:3]
+
     return {
-        "context": "\n\n".join(chunks[:3]),  # Only use top 3 for context
+        "context": "\n\n".join(final_chunks),
         "sources": sources_seen,
     }
 

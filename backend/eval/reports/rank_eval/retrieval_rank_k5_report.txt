@@ -1,0 +1,62 @@
+======================================================================
+RETRIEVAL RANKING EVALUATION REPORT
+======================================================================
+  Timestamp  : 2026-11-18 12:16:03
+  Dataset    : D:\Punk-01\PUNK-01-Real-Time-Conversational-AI-Avatar\backend\eval\test_dataset.json
+  K          : 5
+  Samples    : 25  (errors: 0)
+
+AGGREGATE SCORES
+----------------------------------------------------------------------
+  Recall@5              : 0.5800  (58.0%)
+  Precision@5           : 0.2467  (24.7%)
+  Hit Rate@5            : 0.6000  (60.0%)
+  Avg Retrieval Latency  : 548.9 ms
+
+SUB-K BREAKDOWN  (using retrieved list capped at sub-K)
+----------------------------------------------------------------------
+     K      Recall     Precision
+  ----  ----------  ------------
+     1      0.3000        0.3200
+     3      0.5800        0.2467
+     5      0.5800        0.2467
+
+PER-SAMPLE RESULTS
+----------------------------------------------------------------------
+    #     R@K     P@K   Hit      ms  Question
+  ---  ------  ------  ----  ------  ----------------------------------------
+    1    1.00    0.33     ✅     801  What is Sri Eshwar College of Engineering?
+    2    1.00    0.33     ✅     569  Where is the college located?
+    3    1.00    0.33     ✅     484  What departments are available?
+    4    1.00    0.50     ✅     501  What are the hostel facilities?
+    5    1.00    0.33     ✅     644  What is the fee structure for B.E CSE?
+    6    1.00    0.50     ✅     451  What are the cutoff marks for admission?
+    7    0.00    0.00     ❌     568  Does the college offer placements?
+    8    1.00    0.50     ✅    1371  What higher education support is available?
+    9    1.00    0.50     ✅     408  Is the college NAAC accredited?
+   10    1.00    0.33     ✅     429  What are the college timings?
+   11    0.00    0.00     ❌     425  Are there any research facilities?
+   12    0.00    0.00     ❌     916  What sports facilities are available?
+   13    1.00    0.33     ✅     422  How many students are enrolled?
+   14    1.00    0.50     ✅     441  What is the faculty student ratio?
+   15    0.00    0.00     ❌     436  Are internships mandatory?
+   16    1.00    0.33     ✅     515  What is the average package in placements?
+   17    1.00    0.50     ✅     519  Does the college have a library?
+   18    0.00    0.00     ❌     454  What technical clubs are available?
+   19    0.00    0.00     ❌     420  Is transport facility available?
+   20    0.00    0.00     ❌     456  What scholarships are available?
+   21    0.00    0.00     ❌     441  How do I apply for admission?
+   22    0.00    0.00     ❌     466  What entrepreneurship support exists?
+   23    0.00    0.00     ❌     455  Are there industry collaborations?
+   24    1.00    0.33     ✅     679  What extracurricular activities are offered?
+   25    0.50    0.50     ✅     455  Is there WiFi on campus?
+
+METRIC DEFINITIONS
+----------------------------------------------------------------------
+  Recall@K    = (expected sources found in top-K) / (total expected sources)
+               Measures: 'Did we find everything we needed?'
+  Precision@K = (expected sources found in top-K) / (total sources retrieved)
+               Measures: 'Was what we retrieved actually relevant?'
+  Hit Rate@K  = 1 if ANY expected source appears in top-K, else 0
+               Measures: 'Did at least one good result appear?'
+======================================================================

@@ -1,127 +1,127 @@
 [
   {
-    "question": "What is Sri Eshwar College of Engineering?",
-    "ground_truth": "Sri Eshwar College of Engineering (SECE) is an autonomous engineering institution approved by AICTE and affiliated to Anna University. It is accredited by NAAC with A++ grade and NBA for multiple programs.",
-    "contexts": ["Overview.txt"]
+    "question": "What award did Sri Eshwar College receive from AICTE-CII?",
+    "ground_truth": "Sri Eshwar College received the Best Industry Linked Emerging Engineering Institute Award from AICTE-CII in 2014 among 952 engineering colleges in India.",
+    "contexts": ["Achievements.txt"]
   },
   {
-    "question": "Where is the college located?",
-    "ground_truth": "Sri Eshwar College of Engineering is located in Coimbatore, Tamil Nadu, India.",
-    "contexts": ["Overview.txt"]
+    "question": "What is the CSE department OC cutoff for 2025-2026?",
+    "ground_truth": "The OC cutoff for Computer Science and Engineering (CSE) is 193.5 marks for the academic year 2025-2026.",
+    "contexts": ["Cutoffs.txt"]
   },
   {
-    "question": "What departments are available?",
-    "ground_truth": "The college offers departments in Computer Science and Engineering, Electronics and Communication Engineering, Electrical and Electronics Engineering, Mechanical Engineering, Civil Engineering, Artificial Intelligence and Data Science, and more.",
-    "contexts": ["Departments.txt"]
-  },
-  {
-    "question": "What are the hostel facilities?",
-    "ground_truth": "The college provides separate hostel facilities for boys and girls with amenities like WiFi, mess, recreational facilities, and 24/7 security.",
+    "question": "What room sharing options are available in the hostel?",
+    "ground_truth": "The hostel offers 2-sharing, 3-sharing, and 4-sharing room options with both attached and non-attached bathroom facilities.",
     "contexts": ["Hostel.txt"]
   },
   {
-    "question": "What is the fee structure for B.E CSE?",
-    "ground_truth": "The fee structure varies by program. For B.E Computer Science and Engineering, the annual tuition fee is approximately 1.5 lakhs per year.",
-    "contexts": ["Fees_Structure.txt"]
+    "question": "Does the hostel have gym facilities?",
+    "ground_truth": "Yes, the hostel provides gym and fitness facilities along with other amenities like high-speed Wi-Fi, laundry services, and recreation areas.",
+    "contexts": ["Hostel.txt"]
   },
   {
-    "question": "What are the cutoff marks for admission?",
-    "ground_truth": "Cutoff marks vary by category and program. For CSE, the general category cutoff is typically around 180-190 marks in TNEA counseling.",
-    "contexts": ["Cutoffs.txt"]
+    "question": "What is the highest placement package offered?",
+    "ground_truth": "The highest salary package offered is ₹44 LPA, with average top placements around ₹10 LPA.",
+    "contexts": ["Overview.txt"]
   },
   {
-    "question": "Does the college offer placements?",
-    "ground_truth": "Yes, the college has a dedicated placement cell with strong industry connections. Top recruiters include TCS, Infosys, Wipro, Cognizant, and various startups.",
-    "contexts": ["Achievements.txt"]
+    "question": "Which companies recruit from Sri Eshwar College?",
+    "ground_truth": "Top recruiters include Microsoft, Amazon, Dell Technologies, Cognizant, Infosys, Wipro, Accenture, Zoho, Wells Fargo, and Juspay. Around 200 companies visit the campus every year.",
+    "contexts": ["Overview.txt"]
   },
   {
-    "question": "What higher education support is available?",
-    "ground_truth": "The college provides guidance for higher education including GRE, GATE, TOEFL coaching and assistance with applications to universities abroad.",
+    "question": "What is the contact number for the college?",
+    "ground_truth": "The college contact number is +91 97153 17171 and email is sece@sece.ac.in.",
+    "contexts": ["Overview.txt", "Fees_Structure.txt"]
+  },
+  {
+    "question": "What exams does the Higher Education Centre help prepare for?",
+    "ground_truth": "The Centre for Higher Education provides preparation for GRE, TOEFL, and IELTS examinations for students pursuing higher education abroad.",
     "contexts": ["Higher_Education.txt"]
   },
   {
-    "question": "Is the college NAAC accredited?",
-    "ground_truth": "Yes, Sri Eshwar College of Engineering is accredited by NAAC with A++ grade, demonstrating excellence in academic standards.",
-    "contexts": ["Overview.txt"]
-  },
-  {
-    "question": "What are the college timings?",
-    "ground_truth": "The college operates from 8:30 AM to 4:30 PM on weekdays with classes scheduled in multiple sessions throughout the day.",
-    "contexts": ["Overview.txt"]
-  },
-  {
-    "question": "Are there any research facilities?",
-    "ground_truth": "Yes, the college has well-equipped laboratories and research centers for students and faculty to pursue innovative projects and research work.",
-    "contexts": ["Departments.txt", "Achievements.txt"]
-  },
-  {
-    "question": "What sports facilities are available?",
-    "ground_truth": "The college provides sports facilities including indoor and outdoor courts for basketball, volleyball, cricket, badminton, and a well-equipped gymnasium.",
-    "contexts": ["Overview.txt"]
-  },
-  {
-    "question": "How many students are enrolled?",
-    "ground_truth": "The college has an enrollment of approximately 3000+ students across various undergraduate and postgraduate programs.",
-    "contexts": ["Dataset.txt"]
-  },
-  {
-    "question": "What is the faculty student ratio?",
-    "ground_truth": "The college maintains a healthy faculty-student ratio of approximately 1:15, ensuring personalized attention and quality education.",
-    "contexts": ["Dataset.txt"]
-  },
-  {
-    "question": "Are internships mandatory?",
-    "ground_truth": "Yes, internships are part of the curriculum. Students are encouraged to complete industry internships during their final year to gain practical experience.",
-    "contexts": ["Achievements.txt"]
-  },
-  {
-    "question": "What is the average package in placements?",
-    "ground_truth": "The average placement package is around 4-5 LPA, with the highest package reaching up to 40+ LPA for top performers.",
-    "contexts": ["Achievements.txt"]
-  },
-  {
-    "question": "Does the college have a library?",
-    "ground_truth": "Yes, the college has a central library with a vast collection of books, journals, e-resources, and digital library facilities with 24/7 access.",
-    "contexts": ["Overview.txt"]
-  },
-  {
-    "question": "What technical clubs are available?",
-    "ground_truth": "The college hosts various technical clubs including coding clubs, robotics club, AI/ML club, IoT club, and departmental associations for student engagement.",
-    "contexts": ["Achievements.txt"]
-  },
-  {
-    "question": "Is transport facility available?",
-    "ground_truth": "Yes, the college provides transportation facility with buses covering various routes across Coimbatore and nearby areas.",
-    "contexts": ["Overview.txt"]
-  },
-  {
-    "question": "What scholarships are available?",
-    "ground_truth": "The college offers merit-based scholarships, government scholarships, and financial aid for economically disadvantaged students based on performance and need.",
-    "contexts": ["Fees_Structure.txt"]
-  },
-  {
-    "question": "How do I apply for admission?",
-    "ground_truth": "Admissions are done through TNEA counseling for undergraduate programs. Students need to appear for the 12th board exams and register for TNEA counseling.",
+    "question": "What is the AI&DS BC cutoff mark?",
+    "ground_truth": "The BC cutoff for Artificial Intelligence and Data Science (AI&DS) is 188.5 marks for the academic year 2025-2026.",
     "contexts": ["Cutoffs.txt"]
   },
   {
-    "question": "What entrepreneurship support exists?",
-    "ground_truth": "The college has an innovation and entrepreneurship cell that supports student startups with mentorship, incubation facilities, and funding opportunities.",
-    "contexts": ["Achievements.txt"]
-  },
-  {
-    "question": "Are there industry collaborations?",
-    "ground_truth": "Yes, the college has MoUs with leading companies like TCS, Infosys, Bosch, and various tech firms for internships, projects, and placements.",
-    "contexts": ["Achievements.txt"]
-  },
-  {
-    "question": "What extracurricular activities are offered?",
-    "ground_truth": "The college offers cultural events, technical symposiums, sports competitions, NSS activities, and various club activities throughout the year.",
+    "question": "How many students were placed in 2025?",
+    "ground_truth": "Over 600 students were placed in 2025, with many receiving offers above ₹10 LPA.",
     "contexts": ["Overview.txt"]
   },
   {
-    "question": "Is there WiFi on campus?",
-    "ground_truth": "Yes, the entire campus including hostels is WiFi-enabled with high-speed internet connectivity for academic and research purposes.",
-    "contexts": ["Hostel.txt", "Overview.txt"]
+    "question": "What security features does the hostel have?",
+    "ground_truth": "The hostel has 24-hour security and CCTV surveillance, strict hostel rules and attendance checks, controlled entry and exit timings, and maintains a ragging-free campus environment.",
+    "contexts": ["Hostel.txt"]
+  },
+  {
+    "question": "Which hackathon did CSE students win at Volkswagen?",
+    "ground_truth": "CSE students were selected among the Top 10 teams in Volkswagen Imbiothon 2025.",
+    "contexts": ["Achievements.txt"]
+  },
+  {
+    "question": "What food options are available in the hostel mess?",
+    "ground_truth": "The hostel mess provides South Indian food, North Indian food, Chinese dishes, snacks and beverages with nutritious and hygienic meals served daily.",
+    "contexts": ["Hostel.txt"]
+  },
+  {
+    "question": "Where is Sri Eshwar College located?",
+    "ground_truth": "Sri Eshwar College of Engineering is located in Kondampatti (Post), Vadasithur (via), Coimbatore – 641202, Tamil Nadu, India. It is 34.5 km from Coimbatore International Airport and 29 km from Gandhipuram Bus Stand.",
+    "contexts": ["Overview.txt"]
+  },
+  {
+    "question": "What is the ECE cutoff for SC category?",
+    "ground_truth": "The SC cutoff for Electronics and Communication Engineering (ECE) is 160.5 marks for the academic year 2025-2026.",
+    "contexts": ["Cutoffs.txt"]
+  },
+  {
+    "question": "What technologies are taught in CSE department?",
+    "ground_truth": "The CSE department teaches Artificial Intelligence, Machine Learning, Agile Software Development, Cybersecurity, AR/VR, OOP, Computer Networks, DBMS, Cloud Technologies, Data Science, and programming languages like C, Python, and Java.",
+    "contexts": ["Overview.txt"]
+  },
+  {
+    "question": "What prize did MECH students win in Thiran 2.0?",
+    "ground_truth": "Mechanical Engineering students won 1st prize in Thiran 2.0 E-Bike Competition at Jansons Institute of Technology.",
+    "contexts": ["Achievements.txt"]
+  },
+  {
+    "question": "Does the college offer semester abroad programs?",
+    "ground_truth": "Yes, the Centre for Higher Education facilitates semester abroad programs where students can study in foreign universities through academic collaborations and mobility programs.",
+    "contexts": ["Higher_Education.txt"]
+  },
+  {
+    "question": "What is the vision of Sri Eshwar College?",
+    "ground_truth": "The vision is to be recognized as a premier institution that develops students into globally acknowledged engineering professionals.",
+    "contexts": ["Overview.txt"]
+  },
+  {
+    "question": "What is the Mechanical Engineering OC cutoff?",
+    "ground_truth": "The OC cutoff for Mechanical Engineering is 184 marks for the academic year 2025-2026.",
+    "contexts": ["Cutoffs.txt"]
+  },
+  {
+    "question": "What award did AI&DS students win in SMARTX Hackathon?",
+    "ground_truth": "AI&DS students secured 2nd place in SMARTX Hackathon 2025.",
+    "contexts": ["Achievements.txt"]
+  },
+  {
+    "question": "How should I contact for fee details?",
+    "ground_truth": "For detailed fee information including tuition and hostel fees, students should contact the college reception or admission office at +91 97153 17171.",
+    "contexts": ["Fees_Structure.txt"]
+  },
+  {
+    "question": "What departments are available at Sri Eshwar College?",
+    "ground_truth": "The college offers CSE, AI&DS, AI&ML, CSBS, CCE, IT, Cyber Security, ECE, EEE, MECH, and Science & Humanities departments.",
+    "contexts": ["Overview.txt", "Departments.txt"]
+  },
+  {
+    "question": "What is the Information Technology BC cutoff?",
+    "ground_truth": "The BC cutoff for Information Technology (IT) is 190.5 marks for the academic year 2025-2026.",
+    "contexts": ["Cutoffs.txt"]
+  },
+  {
+    "question": "What Wi-Fi facilities are in the hostel?",
+    "ground_truth": "The hostel provides high-speed Wi-Fi internet access in all rooms and common areas, along with recreation facilities and study spaces.",
+    "contexts": ["Hostel.txt"]
   }
 ]

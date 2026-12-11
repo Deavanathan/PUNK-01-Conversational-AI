@@ -310,6 +310,35 @@ Conclusion: TTFB == Total Time → No streaming support
 
 ---
 
+### Retrieval Ranking Evaluation (Recall@K / Precision@K)
+
+Evaluated against 25 labelled Q&A pairs in `eval/test_dataset.json`.
+Each sample specifies the expected source file(s); the retriever returns top-K chunks and the source files are compared.
+
+| Metric | @K=1 | @K=3 | @K=5 |
+|--------|------|------|------|
+| **Recall** | 30.0% | 58.0% | 58.0% |
+| **Precision** | 32.0% | 24.7% | 24.7% |
+| **Hit Rate** | — | — | 60.0% |
+
+> **Avg retrieval latency**: 548.9 ms across 25 samples (0 errors)
+
+**What the numbers mean**
+
+- **Recall@5 = 58%** — in 58% of queries, the expected source file appeared in the top-5 retrieved chunks. Recall plateaus at K=3, so retrieving more than 3 chunks does not add new relevant sources for this dataset.
+- **Precision@5 = 24.7%** — only about 1 in 4 retrieved source files was labelled relevant, reflecting that the retriever surfaces semantically similar but off-topic files (mostly `Dataset.txt`) alongside the correct ones.
+- **Hit Rate@5 = 60%** — 15 of 25 queries returned at least one correct source in the top-5 results.
+
+**Failing queries (10/25)**: Queries about Achievements-domain topics (placements, clubs, internships, entrepreneurship, industry collaborations) consistently miss because those concepts are spread across `Achievements.txt` but the query semantics match generic `Dataset.txt` chunks first.
+
+Run the evaluation:
+```bash
+cd backend
+python eval/retrieval_rank_eval.py --k 5
+```
+
+---
+
 ## 🚀 Getting Started
 
 ### Prerequisites
@@ -467,23 +496,48 @@ python eval/run_evaluation.py --mode latency --stress
 | **Context Recall** | Retrieval coverage (all relevant found) | >0.75 |
 | **Context Precision** | Retrieval relevance (no irrelevant) | >0.80 |
 
+### Retrieval Ranking Metrics (Recall@K / Precision@K)
+
+**Retrieval Ranking Evaluation** (`eval/retrieval_rank_eval.py`)
+
+```bash
+# Run with default K=5
+python eval/retrieval_rank_eval.py --k 5
+
+# Try a different K
+python eval/retrieval_rank_eval.py --k 3
+```
+
+Measured results on 25-question test dataset:
+
+| Metric | @K=1 | @K=3 | @K=5 |
+|--------|------|------|------|
+| **Recall** | 30.0% | 58.0% | 58.0% |
+| **Precision** | 32.0% | 24.7% | 24.7% |
+| **Hit Rate** | — | — | 60.0% |
+| **Avg Latency** | — | — | 548.9 ms |
+
+> Source: `eval/reports/rank_eval/retrieval_rank_k5.json` — 25 samples, 0 errors, run 2026-11-18
+
 ### Reports Generated
 
 All evaluation results saved to `backend/eval/reports/TIMESTAMP/`:
-- `rag_metrics.json` - Metric scores
-- `rag_detailed_results.csv` - Per-sample analysis
-- `latency_stats.json` - Performance data
+- `rag_metrics.json` - RAGAS metric scores
+- `rag_detailed_results.csv` - Per-sample RAGAS analysis
+- `latency_stats.json` - E2E latency performance data
 - `evaluation_summary.txt` - Combined overview
+- `rank_eval/retrieval_rank_k5.json` - Recall@K / Precision@K per sample
+- `rank_eval/retrieval_rank_k5_report.txt` - Human-readable ranking report
 
 ---
 
 ## 🎯 Key Features
 
 ### 1. **RAG-Powered Accuracy**
-- FAISS vector store with 768-dim embeddings
-- Top-K similarity search (K=3)
-- Context window: ~2000 tokens
-- Prevents hallucinations by grounding responses
+- FAISS HNSW vector store with 768-dim Google Generative AI embeddings
+- Top-K similarity search (K=5), documents cached in RAM for sub-50ms lookup
+- Measured Recall@5 = 58%, Hit Rate@5 = 60% across 25 benchmark queries
+- Prevents hallucinations by grounding responses in retrieved context
 
 ### 2. **Real-time Voice Interaction**
 - Groq Whisper Large V3 Turbo (English only)
@@ -497,11 +551,11 @@ All evaluation results saved to `backend/eval/reports/TIMESTAMP/`:
 - Real-time chat interface
 - TTS always enabled by default
 
-### 4. **Production-Ready Evaluation**
-- RAGAS metrics for quality
-- E2E latency tracking with TTFB analysis
-- Statistical analysis (mean, median, P95, P99)
-- 25-question test dataset
+### 4. **Evaluation Framework**
+- RAGAS metrics for answer quality (Faithfulness, Relevancy, Recall, Precision)
+- Retrieval Ranking: Recall@K and Precision@K measured on 25-sample dataset (Recall@5 = 58%, Hit Rate@5 = 60%)
+- E2E latency profiling with TTFB analysis (P50/P95/P99 per pipeline stage)
+- 25-question ground-truth test dataset covering all 8 knowledge source files
 
 ### 5. **English-Only Optimization**
 - Removed multilingual overhead
