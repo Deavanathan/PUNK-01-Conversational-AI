@@ -38,8 +38,8 @@ FAISS_INDEX_PATH = os.path.join(EMBEDDINGS_DIR, "faiss_index.bin")
 INDEX_MAP_PATH = os.path.join(EMBEDDINGS_DIR, "index_map.pkl")
 
 # ── Chunking ─────────────────────────────────────────────────────────
-CHUNK_SIZE = 1000
-CHUNK_OVERLAP = 50
+CHUNK_SIZE = 300  # Reduced from 1000 for better precision
+CHUNK_OVERLAP = 100  # Increased from 50 for better context preservation
 
 # ── FAISS HNSW tuning ────────────────────────────────────────────────
 HNSW_M = 40
@@ -47,7 +47,7 @@ HNSW_EF_CONSTRUCTION = 200
 HNSW_EF_SEARCH = 64
 
 # ── Retrieval defaults ───────────────────────────────────────────────
-TOP_K = 5
+TOP_K = 10  # Increased from 5 to improve recall
 
 # ── Gemini embedding model ───────────────────────────────────────────
 EMBEDDING_MODEL = "models/gemini-embedding-001"

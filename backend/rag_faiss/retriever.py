@@ -29,6 +29,7 @@ genai.configure(api_key=GEMINI_API_KEY)
 _faiss_index: faiss.Index | None = None
 _index_map: dict[int, tuple[str, int]] | None = None
 _pickle_cache: dict[str, list[str]] = {}
+_query_embedding_cache: dict[str, np.ndarray] = {}  # Query embedding cache
 
 
 def _ensure_loaded():
@@ -60,13 +61,24 @@ def _load_pickle(pickle_filename: str) -> list[str]:
 
 
 def _embed_query(text: str) -> np.ndarray:
-    """Embed a single query string and normalise for cosine similarity."""
+    """Embed a single query string and normalise for cosine similarity. With caching."""
+    
+    # Check cache first
+    cache_key = text.strip().lower()
+    if cache_key in _query_embedding_cache:
+        return _query_embedding_cache[cache_key]
+    
+    # Embed if not cached
     result = genai.embed_content(
         model=EMBEDDING_MODEL,
         content=text,
     )
     vec = np.array([result["embedding"]], dtype=np.float32)
     faiss.normalize_L2(vec)
+    
+    # Cache the result
+    _query_embedding_cache[cache_key] = vec
+    
     return vec
 
 
@@ -100,8 +112,9 @@ def retrieve(query: str, top_k: int = TOP_K) -> dict:
         if source_txt not in sources_seen:
             sources_seen.append(source_txt)
 
+    # Return top 3 chunks (best after retrieving top_k candidates)
     return {
-        "context": "\n\n".join(chunks),
+        "context": "\n\n".join(chunks[:3]),  # Only use top 3 for context
         "sources": sources_seen,
     }
 
